@@ -1,11 +1,8 @@
-# 📱 Android SDK 버전 선정 및 사유 정리
+# 📱 Android SDK 버전
 
 ---
 
-## 🎯 `minSdkVersion`: `Android 9 (API level 28)`
-
-### ✅ 선정 사유
-
+## `minSdkVersion`: `Android 9 (API level 28)`
 1. **Kakao Maps SDK 최소 요구 사항 충족**
     - [공식 문서](https://apis.map.kakao.com/android_v2/docs/) 기준, **Android 6.0(API 23) 이상 지원**
     - Android 9은 이를 충족하며, Kakao Maps SDK 활용에 문제가 없음
@@ -17,9 +14,9 @@
 
 ---
 
-## 🚀 `targetSdkVersion`: `Android 15 (API level 35)`
+## `targetSdkVersion`: `Android 15 (API level 35)`
 
-### ✅ 선정 사유
+### 선정 사유
 
 1. **Google Play 최신 정책 대응**
 
