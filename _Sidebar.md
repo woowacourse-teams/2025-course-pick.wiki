@@ -19,6 +19,7 @@
 - [모니터링 전략](백엔드-모니터링-전략)
 - [인프라 설계](백엔드-인프라-설계)
 - [트러블슈팅](백엔드-트러블슈팅)
+- [Table DROP 방지](https://github.com/woowacourse-teams/2025-course-pick/wiki/Table-DROP-%EB%B0%A9%EC%A7%80)
 
 ### **Android**
 
