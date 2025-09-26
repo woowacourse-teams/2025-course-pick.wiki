@@ -18,7 +18,7 @@
 - [인프라 설계](백엔드-인프라-설계)
 - [트러블슈팅](백엔드-트러블슈팅)
 - [Table DROP 방지](https://github.com/woowacourse-teams/2025-course-pick/wiki/Table-DROP-%EB%B0%A9%EC%A7%80)
-- [백엔드 쿼리 실행 계획 확인](백엔드-쿼리-실행-계획-확인)
+- [백엔드 쿼리 최적화](백엔드-쿼리-최적화)
 
 ## 안드로이드 문서 목록
 
