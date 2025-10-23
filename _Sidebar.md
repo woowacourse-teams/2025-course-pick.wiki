@@ -19,8 +19,11 @@
 - [모니터링 전략](백엔드-모니터링-전략)
 - [인프라 설계](백엔드-인프라-설계)
 - [트러블슈팅](백엔드-트러블슈팅)
-- [Table DROP 방지](https://github.com/woowacourse-teams/2025-course-pick/wiki/Table-DROP-%EB%B0%A9%EC%A7%80)
+- [Table DROP 방지](Table-DROP-방지)
 - [백엔드 쿼리 최적화](백엔드-쿼리-최적화)
+- [부하테스트](백엔드-부하테스트)
+- [무중단배포](백엔드-무중단배포)
+- [확장성고려](백엔드-확장성고려)
 
 ### **Android**
 
