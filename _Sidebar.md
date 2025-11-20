@@ -28,7 +28,7 @@
 ### **Android**
 
 - [코틀린 컨벤션](안드로이드-코틀린-컨벤션)
-- [Jetpack Compose 컨벤션](https://github.com/woowacourse-teams/2025-course-pick/wiki/Jetpack-Compose-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Jetpack Compose 컨벤션](Jetpack-Compose-컨벤션)
 - [리소스 컨벤션](안드로이드-리소스)
 - [기술 스택 선택 및 이유 정리](안드로이드-기술-스택-선택-및-이유-정리)
 - [SDK 버전 선택 및 이유](안드로이드-SDK-버전-선택-및-이유)
